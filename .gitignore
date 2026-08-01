@@ -1,0 +1,42 @@
+# -------------------------------
+# Android / Gradle Project .gitignore
+# -------------------------------
+
+# Ignore IntelliJ/Android Studio project files
+*.iml
+.idea/                # IDE settings, caches, and configs (machine-specific)
+
+# Ignore Gradle build cache and wrapper logs
+.gradle/              # Gradle cache directory
+build/                # Build output (compiled classes, APKs, etc.)
+captures/             # Screenshots taken in Android Studio
+.externalNativeBuild/ # Native build outputs
+.cxx/                 # C++ build intermediates
+
+# Ignore local environment configuration
+local.properties      # Contains SDK paths, machine-specific
+
+# Ignore OS-specific junk files
+.DS_Store             # macOS Finder metadata
+Thumbs.db             # Windows Explorer thumbnail cache
+
+# Ignore log and temporary files
+*.log                 # Build or runtime logs
+*.tmp                 # Temporary files
+
+# Ignore packaged app binaries
+*.apk                 # Android application package
+*.ap_                 # Android package intermediates
+*.aab                 # Android App Bundle
+
+# Ignore compiled Java bytecode
+*.class
+
+# Ignore generated files from ProGuard / R8
+*.dex                 # Dalvik Executable files
+
+# -------------------------------
+# Notes:
+# - Keep source code, Gradle configs, and assets in version control.
+# - Exclude anything generated during build or specific to your local machine.
+# -------------------------------

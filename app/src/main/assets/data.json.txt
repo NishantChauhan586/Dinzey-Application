@@ -1,0 +1,6 @@
+Hey there!
+Add the data.json file of swiggy from the link provided below.
+https://www.kaggle.com/datasets/abhijitdahatonde/swiggy-restuarant-dataset
+and name it as data.json.
+
+Thank You!
