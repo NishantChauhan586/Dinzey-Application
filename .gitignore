@@ -35,6 +35,9 @@ Thumbs.db             # Windows Explorer thumbnail cache
 # Ignore generated files from ProGuard / R8
 *.dex                 # Dalvik Executable files
 
+# Ignore sensitive Firebase config
+app/google-services.json
+
 # -------------------------------
 # Notes:
 # - Keep source code, Gradle configs, and assets in version control.
